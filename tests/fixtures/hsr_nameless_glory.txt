@@ -1,0 +1,11 @@
+Nameless Glory
+Price 9.99
+Subtotal 9.99
+Tax 0.00
+Total US$9.99
+Payment Method: Credit Card/Debit Card ending in - ****
+UID: 600****433
+Receipt ID: 2057300023639017344
+Order ID: 2057300031362359296
+Purchase Date: 2026-05-20
+Do not save payment method

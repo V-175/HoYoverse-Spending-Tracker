@@ -1,0 +1,11 @@
+Blessing of the Welkin Moon
+Price 4.99
+Subtotal 4.99
+Tax 0.41
+Total US$5.40
+Payment Method: Credit Card/Debit Card ending in - 1234
+UID: 600123456
+Receipt ID: 1800000000000000010
+Order ID: 1800000000000000011
+Purchase Date: 2025-02-14
+Do not save payment method

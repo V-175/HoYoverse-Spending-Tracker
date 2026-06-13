@@ -1,0 +1,11 @@
+Genesis Crystals x6480
+Price 99.99
+Subtotal 99.99
+Tax 8.25
+Total US$108.24
+Payment Method: Credit Card/Debit Card ending in - 1234
+UID: 600123456
+Receipt ID: 1800000000000000001
+Order ID: 1800000000000000002
+Purchase Date: 2024-11-03
+Do not save payment method

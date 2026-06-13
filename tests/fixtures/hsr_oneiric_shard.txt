@@ -1,0 +1,11 @@
+Oneiric Shard x1980
+Price 29.99
+Subtotal 29.99
+Tax 2.47
+Total US$32.46
+Payment Method: Credit Card/Debit Card ending in - 5678
+UID: 700987654
+Receipt ID: 1900000000000000001
+Order ID: 1900000000000000002
+Purchase Date: 2025-06-12
+Do not save payment method

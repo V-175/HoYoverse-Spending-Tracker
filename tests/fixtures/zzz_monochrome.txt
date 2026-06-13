@@ -1,0 +1,11 @@
+Monochrome x1990
+Price 29.99
+Subtotal 29.99
+Tax 2.47
+Total US$32.46
+Payment Method: Credit Card/Debit Card ending in - 9012
+UID: 800555111
+Receipt ID: 2000000000000000001
+Order ID: 2000000000000000002
+Purchase Date: 2025-09-30
+Do not save payment method

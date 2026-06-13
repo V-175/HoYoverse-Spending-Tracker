@@ -1,0 +1,30 @@
+# Secrets / auth
+credentials.json
+token.json
+
+# Data
+hoyoverse_purchases.db
+hoyoverse_purchases.db-journal
+output/sample.db
+*.log
+
+# Generated reports (keep sample_* only)
+output/hoyoverse_spending_*.xlsx
+output/hoyoverse_report_*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,9 @@
+Some Mystery Item
+Price 1.99
+Subtotal 1.99
+Tax 0.00
+Payment Method: Credit Card/Debit Card ending in - ****
+UID: 600000000
+Receipt ID: 1234567890
+Order ID: 9876543210
+Purchase Date: 2025-01-01

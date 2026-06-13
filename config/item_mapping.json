@@ -1,0 +1,40 @@
+{
+  "_comment": "Edit this file to extend game attribution. Item names are matched case-insensitively as substrings after stripping quantity suffixes like 'x6480' or '*8080'. Add new product names to the appropriate list and re-run `python main.py --reclassify`.",
+  "genshin": [
+    "Genesis Crystals",
+    "Welkin Moon",
+    "Blessing of the Welkin Moon",
+    "Gnostic Hymn",
+    "Gnostic Chorus",
+    "Stellar Reunion",
+    "Sojourner's Battle Pass",
+    "Sojourner's Battle Pass: Gnostic Hymn",
+    "Sojourner's Battle Pass: Gnostic Chorus",
+    "Genshin Impact Battle Pass"
+  ],
+  "hsr": [
+    "Oneiric Shard",
+    "Express Supply Pass",
+    "Nameless Glory",
+    "Nameless Honor",
+    "Nameless Medal",
+    "Star Rail Pass",
+    "Star Rail Special Pass",
+    "Trailblaze Express",
+    "Honkai: Star Rail Battle Pass"
+  ],
+  "zzz": [
+    "Monochrome",
+    "New Eridu City Pass",
+    "Inter-Knot Membership",
+    "Ridu Weekly",
+    "Encrypted Master Tape",
+    "Boopon",
+    "Polychrome",
+    "Zenless Zone Zero Battle Pass"
+  ],
+  "aliases": {
+    "BoWM": "genshin",
+    "Welkin": "genshin"
+  }
+}
